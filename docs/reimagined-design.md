@@ -35,3 +35,18 @@ Local rendering used system font fallbacks and blocked remote network requests. 
 ## Review
 
 Branch: feature/deadlifter-pr-theme. PR #2. Do not merge without the owner's review.
+
+## Unslop pass
+
+Polished with [unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky ([@heydamir](https://x.com/heydamir)), CC BY 4.0. The audit found light slop, so this was a polish pass that keeps the existing brand, palette, type, layout and content.
+
+- **Direction.** A personal site for a senior software and AI engineer in Beirut, for people hiring or looking for a collaborator. Character: steady, exact, a little wry. World: the late-night gym and the code review, so chalk off-white, deep green and iron. Moment: the after-hours deadlift card. Signature: the mono "PR" arrows and the green status dot.
+- **Spacing.** All values moved to a 4px grid. The stacked override layer was merged into one stylesheet, and the leftover video, tag and motion-toggle rules were removed.
+- **Color.** Hairline borders now use the text color at 10% opacity. The accent is kept for actions, links, the active nav item and the current timeline entry. Eyebrows, meta, stack lines and decorative arrows use the neutral text roles.
+- **Icons.** The ✳ ⌘ ↗ expertise tiles, the ✦ award sparkle and the ♡ glyph were removed. The ◐ theme glyph is now a 16px line moon/sun icon (1.5 stroke).
+- **Copy.** Trailing periods were removed from headlines, labels and captions. The hero eyebrow no longer repeats the H1, and the opportunities line and résumé link are merged into one quiet line. "Deadlifter by night. PR pusher by day." stays exactly as approved.
+- **Type.** Manrope and IBM Plex Mono kept, with weights limited to 400–600 (fewer font files loaded). Tracking eased from −0.065em to at most −0.03em, and set to near zero on small headings.
+- **Details.** Nested radii (filters 12 → 8, deadlift card 20 with 16 padding → photo at 4). Contact tags are no longer pills.
+- **Motion.** Hover lifts on cards and buttons were removed. Hovers are now a border or color step, with a 0.98 scale on press. One easing curve, `cubic-bezier(.22,1,.36,1)`.
+
+The plugin is enabled for the project in `.claude/settings.json`. Run `/unslop` in Claude Code after trusting the project.
