@@ -137,7 +137,7 @@
     copyButton.addEventListener('click', async () => {
       try {
         await navigator.clipboard.writeText('mohsen.abedelaal@gmail.com');
-        if (copyStatus) copyStatus.textContent = 'Email address copied.';
+        if (copyStatus) copyStatus.textContent = 'Email address copied';
       } catch {
         if (copyStatus) copyStatus.textContent = 'Copy unavailable. Use the email link above.';
       }
